@@ -54,3 +54,39 @@ The token used as a linebreak. Default is "\n".
 &nbsp;  
 **vocab_size** : int  
 The maximum vocabulary size of the tokenizer. Default is 30000.
+
+## Attributes
+**vocab_size**  
+Vocabulary size of tokenizer. untrained tokenizers have a vocab_size of None.  
+&nbsp;  
+&nbsp;  
+**special_tokens**  
+A list of special tokens present in the tokenizer's vocabulary, including: unknown_token_string, start_token_string, end_token_string, pad_token_string, new_line_token_string if specified in initialisation.  
+&nbsp;  
+&nbsp;  
+**unkown_token**  
+The tokenizer's unkown token id, if unkown_token_string was specified in initialisation.  
+&nbsp;  
+&nbsp;  
+**start_token**  
+The tokenizer's start token id, if start_token_string was specified in initialisation.  
+&nbsp;  
+&nbsp;  
+**end_token**  
+The tokenizer's end token id, if end_token_string was specified in initialisation.  
+&nbsp;  
+&nbsp;  
+**pad_token**  
+The tokenizer's pad token id, if pad_token_string was specified in initialisation.  
+&nbsp;  
+&nbsp;  
+**new_line_token**  
+The tokenizer's new_line token id, if new_line_token_string was specified in initialisation.  
+&nbsp;  
+&nbsp;  
+**tokenizer_type**  
+The tokenizer's tokenizing type, specified in initialisation. This value is not the specified string, but its respective `tokenizers.Tokenizer` instance.
+&nbsp;  
+&nbsp;  
+**trainer**  
+The tokenizer's trainer. This is the `tokenizer_type`'s respective trainer. This value is the `tokenizers.trainers.*Trainer` instance.
