@@ -1,4 +1,3 @@
-# robo_lib.TokenizerConstructor
 class robo_lib.**TokenizerConstructor**(**min_frequency**=2, 
                  **tokenizer_type**="BPE", 
                  **pre_tokenizers**=["Whitespace"], 
