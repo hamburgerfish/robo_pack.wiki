@@ -1,4 +1,3 @@
-# Parameters
 TokenizerConstructor.**train**(**training_paths**)
 
 train the TokenizerConstructor instance on .txt files specified.
