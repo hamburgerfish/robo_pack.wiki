@@ -8,4 +8,12 @@ The tokenizer used for the decoder data.
 &nbsp;  
 &nbsp;  
 **enc_tokenizer** : robo_lib.TokenizerConstructor  
-Thetokenizer used for the encoder data. If the transformer is decoder-only, this argument can be left unspecified. Default is None.
+Thetokenizer used for the encoder data. If the transformer is decoder-only, this argument can be left unspecified. Default is None.  
+
+## Attributes
+**dec_tokenizer** : robo_lib.TokenizerConstructor  
+The tokenizer specified as dec_tokenizer upon initialisation.  
+&nbsp;  
+&nbsp;  
+**enc_tokenizer** : robo_lib.TokenizerConstructor  
+The tokenizer specified as enc_tokenizer upon initialisation
