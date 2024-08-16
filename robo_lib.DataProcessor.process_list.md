@@ -15,7 +15,7 @@ The raw decoder data to be processed, in the form of a list of strings or a sing
 The length of each piece of decoder processed data. Any piece of data shorter than the specified dec_max_block_size will be padded to match the length. Any piece of data longer than dec_max_block_size will be treated depending on the value specified in dec_block_size_exceeded_policy. If dec_max_block_size is None, the dec_data will be scanned and the maximum length of data in dec_data will be used as the dec_max_block_size. Default is None.  
 &nbsp;  
 &nbsp;  
-**dec_create_mask : bool  
+**dec_create_mask** : bool  
 If true, a tensor for decoder data masks will be created. The masks tensor will allow the transformer to ignore any padding tokens while training. Default is True.  
 &nbsp;  
 &nbsp;  
@@ -33,7 +33,7 @@ The raw encoder data to be processed, in the form of a list of strings. Default 
 The length of each piece of encoder processed data. Any piece of data shorter than the specified enc_max_block_size will be padded to match the length. Any piece of data longer than enc_max_block_size will be treated depending on the value specified in enc_block_size_exceeded_policy. If enc_max_block_size is None, the enc_data will be scanned and the maximum length of data in enc_data will be used as the enc_max_block_size. Default is None.  
 &nbsp;  
 &nbsp;  
-**enc_create_mask : bool  
+**enc_create_mask** : bool  
 If true, a tensor for encoder data masks will be created. The masks tensor will allow the transformer to ignore any padding tokens while training. Default is True.  
 &nbsp;  
 &nbsp;  
