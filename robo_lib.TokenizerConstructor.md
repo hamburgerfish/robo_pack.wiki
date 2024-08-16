@@ -54,7 +54,7 @@ The token used as a linebreak. Default is "\n".
 &nbsp;  
 **vocab_size** : int  
 The maximum vocabulary size of the tokenizer. Default is 30000.
-
+  
 ## Attributes
 **vocab_size**  
 Vocabulary size of tokenizer. untrained tokenizers have a vocab_size of None.  
