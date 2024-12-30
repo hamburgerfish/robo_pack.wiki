@@ -47,6 +47,10 @@ The maximum length of the data the encoder is able to process at a given time. T
 The factor by which the linear layers at the end of each encoder block projects the n_embed values into. Default is 4.  
 &nbsp;  
 &nbsp;  
+**enc_positional_encoding** : bool  
+If set to False, positional encoding is not applied to encoder input. Default is True.  
+&nbsp;  
+&nbsp;  
 **dropout** : float  
 The dropout value used for training. Dropout nullifies a random fraction of the trainable weights each iteration to optimise the training of each weight. Default is 0.1.  
 &nbsp;  
