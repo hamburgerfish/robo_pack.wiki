@@ -1,4 +1,4 @@
-RoboConstructor.**train_robo**(**max_iters**, **eval_interval**, **batch_size**, **training_dir_path**, **eval_dir_path**=None, **eval_iters**=3, **learning_rate**=1e-4, **pad_token**=None, **dec_tokenizer**=None, **save_path**=None, **label_smoothing**=None)  
+RoboConstructor.**train_robo**(**max_iters**, **eval_interval**, **batch_size**, **training_dir_path**, **eval_dir_path**=None, **eval_iters**=3, **learning_rate**=1e-4, **pad_token**=None, **dec_tokenizer**=None, **save_path**=None, **label_smoothing**=None, **optimizer_state_dict_path**=None)  
   
 This method trains the `RoboConstructor` instance on specified data. The training data should be in the form of a tensor of shape (n, dec_block_size) and (n, enc_block_size) for decoder and encoder respectively, where n can be any integer. Additional training parameters can also be specified as arguments to customize training.  
   
@@ -45,6 +45,9 @@ Path to which the trained RoboConstructor instance is saved to every eval_interv
 &nbsp;  
 **label_smoothing** : float  
 Label smoothing value to use when calculating loss. Default is 0.1.  
-  
+&nbsp;  
+&nbsp;  
+**optimizer_state_dict_path** : str
+folder path to save/load optimizer state dict as "opt.pt". If no state dict file found or None, will initialise new optimizer. Default is None.  
 ## Returns
 None
